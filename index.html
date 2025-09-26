@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soumi Mukhopadhyay | 3D Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Soumi Mukhopadhyay</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero / About -->
+    <section id="about" class="section hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="picture.jpg" alt="Soumi" class="profile-pic">
+                <div class="intro">
+                    <h1>Hello, I'm <span class="neon-text">Soumi Mukhopadhyay</span></h1>
+                    <p id="typing"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card tilt">
+                    <h3>Python</h3>
+                    <div class="skill-bar"><div class="skill-progress" style="width:90%"></div></div>
+                </div>
+                <div class="skill-card tilt">
+                    <h3>Java</h3>
+                    <div class="skill-bar"><div class="skill-progress" style="width:80%"></div></div>
+                </div>
+                <div class="skill-card tilt">
+                    <h3>HTML & CSS</h3>
+                    <div class="skill-bar"><div class="skill-progress" style="width:85%"></div></div>
+                </div>
+                <div class="skill-card tilt">
+                    <h3>Machine Learning</h3>
+                    <div class="skill-bar"><div class="skill-progress" style="width:70%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card tilt">
+                    <div class="card-front">
+                        <h3>FaceTrack</h3>
+                        <p>AI-powered attendance system with Flask & OpenCV</p>
+                    </div>
+                    <div class="card-back">
+                        <p>Real-time face detection, LBPH recognizer, CSV storage, dashboard for admins & students.</p>
+                    </div>
+                </div>
+                <div class="project-card tilt">
+                    <div class="card-front">
+                        <h3>Plant Watering System</h3>
+                        <p>Automated irrigation with Arduino & ML</p>
+                    </div>
+                    <div class="card-back">
+                        <p>ML predicts optimal watering based on soil, humidity, temperature. Reduces manual labor & conserves water.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2>Experience & Achievements</h2>
+            <ul class="timeline">
+                <li>
+                    <span>May 2025</span>
+                    <h3>Graphic Designing Intern - InAmigos Foundation</h3>
+                    <p>Designed posters, reels, social media content. Collaborated on fundraising campaigns.</p>
+                </li>
+                <li>
+                    <span>Aug 2025</span>
+                    <h3>Green Skills & AI Intern - Edunet Foundation</h3>
+                    <p>Hands-on ML projects, data-driven implementation.</p>
+                </li>
+                <li>
+                    <span>2024-2025</span>
+                    <h3>Certifications</h3>
+                    <p>Google Data Analytics, AI Foundations: ML, Programming Foundations: Algorithms</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Soumi Mukhopadhyay. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
